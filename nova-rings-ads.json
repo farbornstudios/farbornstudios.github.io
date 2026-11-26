@@ -1,0 +1,5 @@
+{
+  "admob_enabled": false,
+  "unity_enabled": true,
+  "note": "Nova Rings ad switch. Set admob_enabled to true ONLY after Google reinstates the AdMob account. Missing/broken file = AdMob off, Unity on."
+}
